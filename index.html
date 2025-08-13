@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>포트폴리오 목업</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        background-color: #000000;
+      }
+      section {
+        position: relative;
+        width: 100%;
+        /* border: 1px solid #000; */
+      }
+
+      .macbook {
+        z-index: 90;
+        position: relative;
+        display: inline-block;
+        left: -100px;
+        /* border: 1px solid #000; */
+      }
+
+      .macbook img {
+        position: relative;
+        width: 2000px;
+        top: -40px;
+      }
+
+      .macbook-info {
+        position: absolute;
+        top: 200px; /* MacBook 화면 상단과 맞춤 */
+        left: 1700px; /* MacBook 화면 오른쪽에 배치 */
+        z-index: 100;
+        /* border: 1px solid #000; */
+      }
+
+      .macbook-info h1 {
+        margin: 0px;
+        font-family: "Montserrat", sans-serif;
+        font-size: 80px;
+        font-weight: 300;
+        color: #333;
+        white-space: nowrap;
+        /* border: 1px solid #000; */
+        background: rgba(255, 255, 255, 0.9);
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+      }
+
+      .portfolio-iframe1 {
+        position: absolute;
+        width: 1350px;
+        height: 850px;
+        top: 160px;
+        left: 326px;
+        /* border: 1px solid #000; */
+      }
+
+      .mobile-section {
+        white-space: nowrap; /* inline-block 요소들이 줄바꿈되지 않도록 */
+        /* border: 1px solid #000; */
+      }
+
+      .mobile {
+        position: relative;
+        display: inline-block;
+        left: -100px;
+        top: 10px;
+        /* border: 1px solid #000; */
+      }
+
+      .mobile img {
+        width: 930px;
+        height: 100%;
+        position: relative;
+        top: -90px;
+        /* background-color: dodgerblue; */
+      }
+
+      .portfolio-iframe2 {
+        position: absolute;
+        width: 325px;
+        height: 640px;
+        top: 70px;
+        left: 305px;
+        border-bottom-right-radius: 30px;
+        border-bottom-left-radius: 30px;
+      }
+
+      /* 모바일 정보 텍스트도 추가 */
+      .mobile-info {
+        position: absolute;
+        top: 100px;
+        left: 650px; /* 모바일 오른쪽에 배치 */
+        z-index: 100;
+      }
+
+      .mobile-info h2 {
+        margin: 0px;
+        font-family: "Montserrat", sans-serif;
+        font-size: 40px;
+        font-weight: 300;
+        color: #333;
+        white-space: nowrap;
+        background: rgba(255, 255, 255, 0.9);
+        padding: 15px;
+        border-radius: 8px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      }
+      .portfoilo-explan {
+        /* border: 1px solid #000; */
+        display: inline-block;
+        vertical-align: top;
+        font-size: 70px;
+        /* 처음엔 안보이게 */
+        opacity: 0;
+        /* 아래쪽에서 시작 */
+        transform: translateY(50px);
+        /* 애니메이션 */
+        animation: slideUpFadeIn 1.2s ease-out 0.5s forwards;
+      }
+      .portfoilo-explan h1 {
+        font-family: "Montserrat", sans-serif;
+        line-height: 1.5em;
+        color: #ffffff;
+      }
+
+      /* 🆕 슬라이드업 애니메이션 정의 */
+      @keyframes slideUpFadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(50px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .portfoilo-explan a {
+        text-decoration: none;
+        /* 부모 색상 상속 */
+        color: inherit;
+      }
+      .portfoilo-explan a:hover {
+        color: #0dace3;
+        transition: all 0.3s ease;
+      }
+
+      /* 반응형 대응 */
+      /* @media (max-width: 2200px) {
+        .macbook-info {
+          left: 1500px;
+        }
+        .macbook-info h1 {
+          font-size: 60px;
+          padding: 15px;
+        }
+      }
+
+      @media (max-width: 1800px) {
+        .macbook-info {
+          left: 1300px;
+          top: 300px;
+        }
+        .macbook-info h1 {
+          font-size: 50px;
+          padding: 12px;
+        }
+        .mobile-info {
+          left: 550px;
+        }
+        .mobile-info h2 {
+          font-size: 30px;
+        }
+      }
+
+      @media (max-width: 1400px) {
+        .macbook-info {
+          left: 1400px;
+          top: 400px;
+        }
+        .macbook-info h1 {
+          font-size: 40px;
+          padding: 10px;
+        }
+        .mobile-info {
+          left: 450px;
+          top: 200px;
+        }
+        .mobile-info h2 {
+          font-size: 25px;
+        }
+      } */
+    </style>
+  </head>
+  <body>
+    <section>
+      <div class="macbook">
+        <img src="img/macbook.png" alt="MacBook 목업" />
+        <iframe
+          class="portfolio-iframe1"
+          src="https://yongjunos.github.io/Portfolio/"
+          frameborder="0"
+          title="포트폴리오 데스크톱 버전"
+        ></iframe>
+        <div class="macbook-info">
+          <h1>1350 × 850</h1>
+        </div>
+      </div>
+
+      <div class="mobile-section">
+        <div class="mobile">
+          <img src="img/iphone-mockup.png" alt="iPhone 목업" />
+          <iframe
+            class="portfolio-iframe2"
+            src="https://yongjunos.github.io/Portfolio/"
+            frameborder="0"
+            title="포트폴리오 모바일 버전"
+          ></iframe>
+          <div class="mobile-info">
+            <h2>325 × 640</h2>
+          </div>
+        </div>
+        <div class="portfoilo-explan">
+          <h1>
+            <a href="https://yongjunos.github.io/Portfolio/" target="_blank"
+              >건축회사 컨셉의 <br />
+              반응형 웹사이트입니다</a
+            >
+          </h1>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
